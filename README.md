@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Service-Operations-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Service-Operations-Management?style=flat-square&logo=github&color=yellow" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Service-Operations-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Service-Operations-Management?style=flat-square&logo=github&color=yellow" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Service-Operations-Management/forks"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Service-Operations-Management?style=flat-square&logo=github&color=orange" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Service-Operations-Management/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Service-Operations-Management?style=flat-square&logo=github&color=red" alt="GitHub Issues" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Service-Operations-Management/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Service-Operations-Management?style=flat-square&color=blue" alt="License" /></a>
@@ -53,7 +53,7 @@ The **Field Service Management (FSM)** market is estimated at **$5.2B+ (2024)** 
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | License | Description |
+| Project | ⭐ GitHub_Stars | License | Description |
 |---------|---------|---------|-------------|
 | **[ERPNext](https://github.com/frappe/erpnext)** | [![GitHub Repo stars](https://img.shields.io/github/stars/frappe/erpnext?style=social)](https://github.com/frappe/erpnext/stargazers) | GPL-3.0 | Full ERP with service operations: customers, serialized equipment, maintenance schedules, support issues, stock, accounting. Not dispatch-first; no polished dispatcher map or offline tech workflow. Best for ERP-first businesses. |
 | **[OCA/field-service](https://github.com/OCA/field-service)** | [![GitHub Repo stars](https://img.shields.io/github/stars/OCA/field-service?style=social)](https://github.com/OCA/field-service/stargazers) | AGPL-3.0 | Odoo Community + OCA modules = closest to true open-source FSM stack. Adds field service orders, agreements, recurring work, routes, CRM, stock, expenses, signatures, skills. Requires technical ownership (hosting, upgrades, module selection). |
@@ -72,7 +72,7 @@ The **Field Service Management (FSM)** market is estimated at **$5.2B+ (2024)** 
 | **[Kavinn2007/Project-Keystone](https://github.com/Kavinn2007/Project-Keystone)** | [![GitHub Repo stars](https://img.shields.io/github/stars/Kavinn2007/Project-Keystone?style=social)](https://github.com/Kavinn2007/Project-Keystone/stargazers) | MIT | Production-ready enterprise FSM platform. Work orders, scheduling, dispatch, asset management, inventory, mobile apps. |
 | **[smarfle/awesome-field-service](https://github.com/smarfle/awesome-field-service)** | [![GitHub Repo stars](https://img.shields.io/github/stars/smarfle/awesome-field-service?style=social)](https://github.com/smarfle/awesome-field-service/stargazers) | MIT | Curated list of free, official resources for home and field service businesses, by trade. Complementary awesome list. |
 
-> **Sorting**: By GitHub stars (descending). Star badges link to each repo's stargazers page. Click to see current count.
+> **Sorting**: By GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page. Click to see current count.
 
 ### 🎯 Quick Recommendations by Use Case
 
@@ -90,7 +90,7 @@ The **Field Service Management (FSM)** market is estimated at **$5.2B+ (2024)** 
 
 1. **Fork** the repo
 2. **Add/edit** entries in `README.md` (follow existing table format)
-3. **Include**: name, link, 1–2 sentence description, SaaS vs open-source, pricing (for SaaS), stars (for OSS)
+3. **Include**: name, link, 1–2 sentence description, SaaS vs open-source, pricing (for SaaS), GitHub_Stars (for OSS)
 4. **Submit PR** with a short explanation
 
 > ⭐ Star the repo if you find it useful!
